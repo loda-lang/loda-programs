@@ -1,5 +1,6 @@
 ; A401353: Period-six sequence 1, 5, 3, 6, 2, 4
 ; Submitted by Regelsuche
+; The low-to-high base-7 digits of 74271 are 1,5,3,6,2,4.
 
 #offset 0
 mod $0,6
