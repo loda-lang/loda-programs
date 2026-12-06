@@ -8,7 +8,6 @@ mul $1,$0
 add $1,24
 mul $1,$0
 add $1,20
-mul $1,$0
-add $1,3
-div $1,3
-mov $0,$1
+mul $0,$1
+add $0,3
+div $0,3
