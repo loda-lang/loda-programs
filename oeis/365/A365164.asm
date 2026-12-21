@@ -6,7 +6,6 @@
 
 mov $3,$0
 sub $0,1
-add $3,11
 mul $3,4
 lpb $3
   sub $1,$3
