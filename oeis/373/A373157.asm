@@ -6,5 +6,4 @@
 #offset 1
 
 dir $0,8
-mov $1,$0
 mod $0,2

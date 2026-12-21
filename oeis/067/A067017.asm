@@ -14,7 +14,6 @@ mov $17,2
 lpb $0
   sub $0,1
   mov $18,$4
-  mov $1,0
   rol $1,17
   mov $17,$18
 lpe
