@@ -6,6 +6,5 @@
 pow $0,2
 mul $0,2
 nrt $0,2
-mov $1,$0
 pow $0,2
 div $0,4
